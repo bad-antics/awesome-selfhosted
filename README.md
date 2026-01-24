@@ -1545,6 +1545,7 @@ _See also: [awesome-sysadmin/Monitoring](https://github.com/awesome-foss/awesome
 - [Wakupator](https://github.com/Gibus21250/Wakupator) - Wake On LAN Machine Manager based on network traffic. `MIT` `C`
 
 
+- [NullSec Watchdog](https://github.com/bad-antics/nullsec-watchdog) - Self-hosted network security monitoring suite with intrusion detection, traffic analysis, and automated alerting. ([Source Code](https://github.com/bad-antics/nullsec-watchdog)) `MIT` `Python/Docker`
 ### Note-taking & Editors
 
 **[`^        back to top        ^`](#awesome-selfhosted)**
